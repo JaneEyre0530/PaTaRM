@@ -26,7 +26,5 @@ Our implementation is based on the [VERL framework](https://github.com/volcengin
 
 1. Install the base VERL framework
 2. Replace the necessary library files from `code_you_need_add/`
-3. Use the appropriate training script based on your reward modeling approach:
-   - For pointwise: use`verl/trainer/main_ppo.py`
-   - For pairwise: use`verl/trainer/main_ppo_pair.py`
+3. Use the appropriate training script based on your reward modeling approach
 
