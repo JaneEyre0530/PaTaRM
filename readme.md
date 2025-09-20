@@ -1,4 +1,4 @@
-# TaPoRM Training Code
+# TaPaRM Training Code
 
 This repository contains the training code for our TaPoRM model, built upon the VERL framework.
 
