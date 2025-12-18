@@ -14,9 +14,9 @@ Our implementation is based on the [VERL framework](https://github.com/volcengin
 
 ### Training Scripts
 - **Pointwise Training**: `verl/trainer/main_ppo.py`
-  - Standard PPO training with pointwise reward signals
+  - using preference pairs to train pointwise model(ourmethods)
 - **Pairwise Training**: `verl/trainer/main_ppo_pair.py` 
-  - Modified PPO training supporting pairwise reward comparisons
+  - using preference pairs to train pairwise model
 
 ### Library Dependencies
 - **Location**: `code_you_need_add/`
